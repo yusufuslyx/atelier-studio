@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ATELIER STUDIO — Mimarlık, iç mekân ve yaşam alanları tasarımı.">
+  <title>ATELIER STUDIO — Architecture & Interiors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <a href="#home" class="logo">ATELIER<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Ana Sayfa</a>
+      <a href="#about">Hakkımızda</a>
+      <a href="#projects">Projeler</a>
+      <a href="#services">Hizmetler</a>
+      <a href="#contact" class="nav-contact">İletişim ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow light">MİMARLIK · İÇ MEKÂN · TASARIM</p>
+        <h1>Spaces that<br><em>inspire living.</em></h1>
+        <p class="hero-description">
+          Mekânları yalnızca tasarlamıyoruz. Onlara karakter,
+          anlam ve yaşam katıyoruz.
+        </p>
+        <a href="#projects" class="button button-light">
+          Projelerimizi keşfet <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>EST. 2020 — ISTANBUL</span>
+        <span>01 / 04</span>
+      </div>
+    </section>
+
+    <section class="intro section-padding" id="about">
+      <div class="section-label">
+        <span>01</span>
+        <span>HAKKIMIZDA</span>
+      </div>
+
+      <div class="intro-content">
+        <p class="eyebrow">TASARIMIN ÖTESİNDE</p>
+        <h2>Her mekânın anlatacak<br>bir <em>hikâyesi vardır.</em></h2>
+        <div class="intro-bottom">
+          <p>
+            ATELIER STUDIO olarak mimarlık ve iç mekân tasarımını
+            zamansız estetikle buluşturuyoruz. Her projemizde
+            sadeliği, işlevselliği ve özgünlüğü ön planda tutuyoruz.
+          </p>
+          <a href="#contact" class="text-link">Birlikte tasarlayalım ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-padding" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SEÇİLMİŞ ÇALIŞMALAR</p>
+          <h2>Öne çıkan <em>projeler.</em></h2>
+        </div>
+        <span class="project-count">PORTFOLYO — 2026</span>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Tümü</button>
+        <button class="filter" data-filter="interior">İç Mekân</button>
+        <button class="filter" data-filter="architecture">Mimarlık</button>
+        <button class="filter" data-filter="commercial">Ticari</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-category="interior">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Modern ve ferah oturma odası" loading="lazy">
+            <span class="project-number">01</span>
+          </div>
+          <div class="project-info">
+            <div><h3>Serenity House</h3><p>İç Mekân Tasarımı</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="architecture">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Çağdaş mimari villa" loading="lazy">
+            <span class="project-number">02</span>
+          </div>
+          <div class="project-info">
+            <div><h3>Casa Moderna</h3><p>Mimari Tasarım</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="commercial">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Modern ofis tasarımı" loading="lazy">
+            <span class="project-number">03</span>
+          </div>
+          <div class="project-info">
+            <div><h3>Form Office</h3><p>Ticari Tasarım</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="interior">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85" alt="Minimalist iç mekân" loading="lazy">
+            <span class="project-number">04</span>
+          </div>
+          <div class="project-info">
+            <div><h3>Casa Beige</h3><p>İç Mekân Tasarımı</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-image"></div>
+      <div class="statement-content">
+        <p class="eyebrow light">TASARIM FELSEFEMİZ</p>
+        <h2>Less, but<br><em>better.</em></h2>
+        <p>Gerçek tasarım, fazlalıkları çıkardığınızda geriye kalan şeydir.</p>
+      </div>
+    </section>
+
+    <section class="services section-padding" id="services">
+      <div class="section-label">
+        <span>02</span>
+        <span>HİZMETLERİMİZ</span>
+      </div>
+
+      <div class="services-content">
+        <p class="eyebrow">NE YAPIYORUZ?</p>
+        <h2>Fikirden mekâna,<br><em>her detayda.</em></h2>
+
+        <div class="service-list">
+          <div class="service-item">
+            <span>01</span><h3>Mimari Tasarım</h3><span>↗</span>
+          </div>
+          <div class="service-item">
+            <span>02</span><h3>İç Mekân Tasarımı</h3><span>↗</span>
+          </div>
+          <div class="service-item">
+            <span>03</span><h3>3D Görselleştirme</h3><span>↗</span>
+          </div>
+          <div class="service-item">
+            <span>04</span><h3>Proje Danışmanlığı</h3><span>↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-padding" id="contact">
+      <div class="contact-top">
+        <p class="eyebrow light">BİRLİKTE ÇALIŞALIM</p>
+        <h2>Bir sonraki projeniz<br><em>burada başlayabilir.</em></h2>
+        <a href="mailto:hello@atelierstudio.example" class="contact-email">
+          hello@atelierstudio.example ↗
+        </a>
+      </div>
+
+      <div class="contact-bottom">
+        <p>Yeni fikirler, yeni mekânlar, yeni hikâyeler.</p>
+        <a href="#home" class="back-top">Yukarı dön ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">ATELIER<span>.</span></a>
+    <p>© <span id="year"></span> ATELIER STUDIO. Tüm hakları saklıdır.</p>
+    <p>DESIGNED WITH INTENTION.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
